@@ -1,7 +1,10 @@
 import axios from 'axios'
 import toast from 'react-hot-toast'
 
-export const BASE_URL = '/api/v1'
+const API_URL = import.meta.env.VITE_API_URL
+
+export const BASE_URL = `${API_URL}/api/v1`
+// export const BASE_URL = '/api/v1'
 
 const api = axios.create({
   baseURL: BASE_URL,
